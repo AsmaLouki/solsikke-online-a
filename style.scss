@@ -1,0 +1,147 @@
+// Table of contents
+// 1. Variables
+// 2. Mixins
+// 3. General styling
+// 4. Header and navigation
+// 5. Main-image
+// 6. Intro
+// 7. Content and button
+// 8. Banner
+// 9. Information
+// 10. Footer
+
+// 1. Variables
+
+$dark-blue: #002D65;
+$yellow: #FBC100;
+$blue: #014397;
+$background: #F8F8F8;
+$font: Arial, sans-serif;
+$spacing: 24px;
+
+// 2. Mixins
+
+@mixin button-style($button-background: $blue) {
+    display: block;
+    padding: 12px;
+    background-color: $button-background;
+    color: $background;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+// 3. General styling
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: $background;
+    font-family: $font;
+    color: black;
+}
+
+h1,
+h2 {
+    text-align: center;
+    font-weight: 400;
+    margin: 0 0 16px;
+}
+
+p {
+    line-height: 1.5;
+    margin: 0 0 16px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+// 4. Header and navigation
+
+header {
+    background-color: $yellow;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 5%;
+
+    img {
+        width: 40px;
+    }
+
+    nav {
+        display: flex;
+        gap: 30px;
+
+        a {
+            color: black;
+            text-decoration: none;
+        }
+    }
+}
+
+// 5. Main-image
+
+.Main-image {
+    width: 100%;
+    height: auto;
+}
+
+// 6. Intro
+
+.intro {
+    padding: $spacing 11%;
+    border-bottom: 1px solid $blue;
+}
+
+// 7. Content and button
+
+.content {
+    padding: $spacing 11%;
+
+    img {
+        width: 100%;
+        margin-bottom: 16px;
+    }
+
+    .button-blue {
+        @include button-style;
+        width: 73%;
+        margin: 16px auto 0;
+    }
+}
+
+// 8. Banner
+
+.banner {
+    width: 100%;
+    height: auto;
+}
+
+// 9. Information
+
+.information {
+    background-color: rgba($yellow, 0.5);
+    padding: $spacing 11%;
+}
+
+// 10. Footer
+
+footer {
+    background-color: $dark-blue;
+    color: $background;
+    text-align: center;
+    padding: 40px $spacing;
+    img {
+        width: 16%;
+        margin: 0 auto 20px;
+    }
+    p {
+        margin: 0;
+    }
+}
